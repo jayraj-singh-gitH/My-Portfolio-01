@@ -155,7 +155,7 @@ export default function Contact() {
   };
 
   const verifiedLinks = [
-    { label: 'GitHub', href: PERSONAL_INFO.links.github, icon: GithubIcon, sub: '@raj005-gitH' },
+    { label: 'GitHub', href: PERSONAL_INFO.links.github, icon: GithubIcon, sub: '@jayraj-singh-gitH' },
     { label: 'LinkedIn', href: PERSONAL_INFO.links.linkedin, icon: LinkedinIcon, sub: 'jayrajsinght' },
     { label: 'LeetCode', href: PERSONAL_INFO.links.leetcode, icon: Code2, sub: '300+ Problems Solved' },
     { label: 'Resume', href: PERSONAL_INFO.links.resume, icon: FileText, sub: 'Google Drive Document' },

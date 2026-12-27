@@ -16,10 +16,10 @@ export const PERSONAL_INFO = {
   // Paste your access key here OR set VITE_WEB3FORMS_ACCESS_KEY in your .env file
   web3FormsAccessKey: "",
   links: {
-    github: "https://github.com/raj005-gitH",
+    github: "https://github.com/jayraj-singh-gitH",
     linkedin: "https://www.linkedin.com/in/jayrajsinght",
     leetcode: "https://leetcode.com/u/raj005-leetC/",
-    resume: "https://drive.google.com/file/d/1mtGimgnDRADfsenhZGTyURYlePVYuF2O/view",
+    resume: "https://drive.google.com/file/d/1uSZ93WEmUUxp_Tp1yoKSD-7JxpdeV7Yv/view",
     legacyPortfolio: "https://www.jayrajsingh.in/"
   },
   // Portrait photo configuration
@@ -67,7 +67,7 @@ export const PROJECTS = [
     featured: true,
     image: "/avoa.png",
     liveUrl: "https://avoa.in/",
-    githubUrl: "https://github.com/raj005-gitH/Avoa---Find-Your-Next-Stay/",
+    githubUrl: "https://github.com/jayraj-singh-gitH/Avoa---Find-Your-Next-Stay/",
     statusBadge: "Live Production Platform",
     summary:
       "A complete travel listing marketplace engineered with the MERN stack. Designed with responsive discovery feeds, multi-role listing workflows, authenticated review mechanisms, and a performance-driven React frontend migrated to Vite.",
@@ -94,7 +94,7 @@ export const PROJECTS = [
     featured: true,
     image: "/hukoom.png",
     liveUrl: "https://hukoomweb.vercel.app/",
-    githubUrl: "https://github.com/raj005-gitH/Hukoom-Web",
+    githubUrl: "https://github.com/jayraj-singh-gitH/Hukoom-Web",
     statusBadge: "Live Prototype",
     summary:
       "A dual-sided service platform bridging local customers with vetted service specialists. Features distinct consumer vs. provider workflows, role-based access control, interactive scheduling logic, and service cataloging.",
@@ -121,7 +121,7 @@ export const PROJECTS = [
     featured: false,
     image: "/tradeblitz.png",
     liveUrl: null, // Exploratory prototype
-    githubUrl: "https://github.com/raj005-gitH/TradeBlitz",
+    githubUrl: "https://github.com/jayraj-singh-gitH/TradeBlitz",
     statusBadge: "Engineering Exploration",
     summary:
       "An experimental financial tooling exploration focusing on real-time data feeds, mock order matching logic, and responsive charting interactions.",
@@ -141,7 +141,7 @@ export const PROJECTS = [
 
 export const ENGINEERING_METRICS = {
   leetcodeCount: "300+",
-  leetcodeUrl: "https://leetcode.com/u/raj005-leetC/",
+  leetcodeUrl: "https://leetcode.com/u/jayraj-singh-leetC/",
   leetcodeHeadline: "Algorithmic Rigor & Problem Solving",
   leetcodeNote:
     "300+ problems solved across Data Structures & Algorithms (LeetCode profile raj005-leetC). Focused on developing intuitive complexity analysis (O(N) time/space trade-offs) and systematic edge-case debugging.",
